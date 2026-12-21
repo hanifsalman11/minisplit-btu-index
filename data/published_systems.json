@@ -698,5 +698,15 @@
     "seer2": 20.5,
     "sqft": 720,
     "date": "2026-12-20"
+  },
+  {
+    "system_name": "Pioneer Mini Split 9000 Btu 230V",
+    "slug": "pioneer-mini-split-9000-btu-230v-btu-cost-calculator",
+    "title": "Pioneer Mini Split 9000 Btu 230V BTU Sizing, SEER2 Power Cost & Breaker Calculator (2026)",
+    "description": "Calculate exact room square footage coverage, monthly SEER2 electricity bill, running watts, and NEC breaker size for the Pioneer Mini Split 9000 Btu 230V.",
+    "btu": 9000,
+    "seer2": 20.5,
+    "sqft": 360,
+    "date": "2026-12-21"
   }
 ]
